@@ -1,57 +1,59 @@
-# ESP32 Emergency Rescue Beacon
+# ECE Technical Portfolio
 
-## Overview
-This student prototype explores a compact emergency-alert transmitter using an ESP32 and LoRa communication. The intended concept is to send an identifier and selected sensor readings to a separate receiver for display.
+**Embedded Systems | IoT | Arduino | ESP32 | Electronics Design**
 
-## Problem Statement
-In some emergency-response scenarios, a person may need a simple way to send an alert and basic status information to a nearby receiving station.
+Welcome! I am an Electronics and Communication Engineering student interested in building practical electronics and embedded-system projects.
 
-## Project Objectives
-- Build an ESP32-based transmitter prototype.
-- Read data from an attached sensor module.
-- Provide a manual emergency-alert input.
-- Explore LoRa communication with a separate receiver.
-- Display received test messages on a dashboard or serial monitor.
+## About Me
+I enjoy learning by designing, building, testing and documenting electronics projects. My current interests include microcontrollers, sensor interfacing, wireless communication, IoT and digital electronics.
 
-## Hardware
-| Component | Role |
-|---|---|
-| ESP32 DevKit V1 | Main controller |
-| MAX30102 module | Experimental pulse / SpO₂ sensor interface |
-| Ai-Thinker Ra-02 SX1278 | LoRa radio module |
-| Push button | Manual alert input |
-| Buzzer | Local indication |
-| Battery and charging module | Portable power prototype |
+## Technical Skills
+- **Microcontrollers:** Arduino, ESP32
+- **Programming:** Arduino C/C++ (beginner-to-intermediate; list only what you can demonstrate)
+- **Embedded systems:** GPIO, ADC, PWM, I2C, SPI and UART
+- **Wireless / IoT:** Wi-Fi, LoRa concepts, sensor-data monitoring
+- **Tools:** Arduino IDE, VS Code, Wokwi, GitHub
+- **Electronics:** Breadboard prototyping, sensor interfacing, circuit documentation
 
-## System Flow
-1. The ESP32 starts and checks connected modules.
-2. The sensor interface is read when available.
-3. A button press can request an alert.
-4. A message is prepared for wireless transmission.
-5. A compatible receiver can display the test message.
+## Featured Projects
 
-## Current Status
-**Status: Prototype / development.** Update this section after testing. Do not describe the sensor readings as medically accurate or the prototype as a certified emergency or medical device.
+### 1. ESP32 Emergency Rescue Beacon
+A prototype concept for transmitting an emergency alert and sensor information from an ESP32-based wearable or portable unit to a receiver.
 
-## Add Your Evidence
-- `../../assets/photos/` – add your own build photographs.
-- `../../assets/circuit-diagrams/` – add your own wiring or block diagrams.
-- Add source code in a folder named `src/` when it is ready to share.
+- Controller: ESP32 DevKit V1
+- Sensor: MAX30102 pulse-oximeter module (prototype integration)
+- Wireless module: Ai-Thinker Ra-02 SX1278 LoRa
+- Planned / implemented functions must be identified accurately in the project page.
+- [View project details](projects/esp32-emergency-rescue-beacon/README.md)
 
-## Testing Checklist
-- [ ] ESP32 uploads and starts reliably.
-- [ ] Sensor is detected on the I²C bus.
-- [ ] Button input is detected.
-- [ ] LoRa transmitter and receiver exchange a test message.
-- [ ] Receiver handles missing or invalid sensor values.
-- [ ] Power system is tested safely.
-- [ ] Circuit diagram matches the final physical wiring.
+### 2. SMART-SERPENT – Snake-Inspired Rescue Robot
+A student engineering project concept exploring a segmented robot for navigating confined or uneven spaces.
 
-## Limitations and Safety
-This is an educational prototype only. Do not rely on it for real emergency response, medical diagnosis or treatment. Test radio modules only in accordance with local radio regulations and module requirements.
+- Target body length: approximately 60 cm
+- Control concept: manual and autonomous modes
+- Planned extensions: environmental sensing and lightweight payload carriage
+- [View project details](projects/smart-serpent/README.md)
 
-## Future Improvements
-- Improve message validation and error handling.
-- Add a clear receiver-side status display.
-- Improve enclosure and power management.
-- Document range tests under lawful, controlled conditions.
+## Project Documentation
+For each project, add:
+1. A short problem statement and objective
+2. Block diagram and circuit diagram
+3. Components and specifications
+4. Source code with comments
+5. Build photographs
+6. Test results and limitations
+7. What you learned and future improvements
+
+## Tools & Learning
+- [Arduino IDE](https://www.arduino.cc/en/software/)
+- [Wokwi Simulator](https://wokwi.com/)
+- [KiCad](https://www.kicad.org/)
+- [GitHub](https://github.com/)
+
+## Contact
+For project or learning-related enquiries, use a suitable contact method with parent/guardian guidance where required.
+
+**Email:** Add a professional contact email only if you are comfortable sharing it publicly. Do not publish your home address, phone number, student ID, passwords or private documents.
+
+---
+*Portfolio note: Update every project status honestly. Distinguish completed, tested, prototype and planned features. Do not upload private credentials, Wi-Fi passwords, API keys or personal data.*
