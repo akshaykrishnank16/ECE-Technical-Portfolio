@@ -1,59 +1,53 @@
-# ECE Technical Portfolio
+# SMART-SERPENT – Snake-Inspired Rescue Robot
 
-**Embedded Systems | IoT | Arduino | ESP32 | Electronics Design**
+## Overview
+SMART-SERPENT is a student project concept for a segmented robot inspired by snake locomotion. Its goal is to explore how a compact robot could move through narrow or uneven spaces for inspection and educational rescue demonstrations.
 
-Welcome! I am an Electronics and Communication Engineering student interested in building practical electronics and embedded-system projects.
+## Project Objectives
+- Explore a modular, segmented mechanical body.
+- Develop manual control.
+- Investigate autonomous movement as a later stage.
+- Explore safe environmental sensing.
+- Demonstrate a lightweight payload concept.
 
-## About Me
-I enjoy learning by designing, building, testing and documenting electronics projects. My current interests include microcontrollers, sensor interfacing, wireless communication, IoT and digital electronics.
+## Design Targets
+- Approximate body length: 60 cm
+- Control modes: manual and autonomous (planned / prototype status must be updated)
+- Construction: low-cost, workshop-friendly materials; no 3D printer required
 
-## Technical Skills
-- **Microcontrollers:** Arduino, ESP32
-- **Programming:** Arduino C/C++ (beginner-to-intermediate; list only what you can demonstrate)
-- **Embedded systems:** GPIO, ADC, PWM, I2C, SPI and UART
-- **Wireless / IoT:** Wi-Fi, LoRa concepts, sensor-data monitoring
-- **Tools:** Arduino IDE, VS Code, Wokwi, GitHub
-- **Electronics:** Breadboard prototyping, sensor interfacing, circuit documentation
+## Proposed Subsystems
+| Subsystem | Purpose |
+|---|---|
+| Microcontroller | Main control |
+| Motor drivers | Motor control |
+| Motors / servos | Segment movement |
+| Battery system | Portable power |
+| Sensors | Basic obstacle / environment sensing |
+| Chassis links | Connect body segments |
 
-## Featured Projects
+## Development Stages
+1. Build and test one segment.
+2. Verify safe movement on a flat surface.
+3. Add further segments and test mechanical alignment.
+4. Implement manual control.
+5. Add and test autonomous features separately.
+6. Document payload and sensor tests.
 
-### 1. ESP32 Emergency Rescue Beacon
-A prototype concept for transmitting an emergency alert and sensor information from an ESP32-based wearable or portable unit to a receiver.
+## Current Status
+**Status: Design / development.** Update this after each completed test. Do not label autonomous navigation, rescue capability or payload capacity as completed until demonstrated.
 
-- Controller: ESP32 DevKit V1
-- Sensor: MAX30102 pulse-oximeter module (prototype integration)
-- Wireless module: Ai-Thinker Ra-02 SX1278 LoRa
-- Planned / implemented functions must be identified accurately in the project page.
-- [View project details](projects/esp32-emergency-rescue-beacon/README.md)
+## Evidence to Add
+- Mechanical sketches and dimensions
+- Circuit and wiring diagrams
+- Build photographs
+- Controller source code
+- Test videos and observations
 
-### 2. SMART-SERPENT – Snake-Inspired Rescue Robot
-A student engineering project concept exploring a segmented robot for navigating confined or uneven spaces.
+## Limitations and Safety
+This is an educational demonstration robot, not a certified search-and-rescue device. Keep demonstrations supervised, use low-speed tests, secure moving parts and avoid testing around people, animals, stairs or hazardous environments.
 
-- Target body length: approximately 60 cm
-- Control concept: manual and autonomous modes
-- Planned extensions: environmental sensing and lightweight payload carriage
-- [View project details](projects/smart-serpent/README.md)
-
-## Project Documentation
-For each project, add:
-1. A short problem statement and objective
-2. Block diagram and circuit diagram
-3. Components and specifications
-4. Source code with comments
-5. Build photographs
-6. Test results and limitations
-7. What you learned and future improvements
-
-## Tools & Learning
-- [Arduino IDE](https://www.arduino.cc/en/software/)
-- [Wokwi Simulator](https://wokwi.com/)
-- [KiCad](https://www.kicad.org/)
-- [GitHub](https://github.com/)
-
-## Contact
-For project or learning-related enquiries, use a suitable contact method with parent/guardian guidance where required.
-
-**Email:** Add a professional contact email only if you are comfortable sharing it publicly. Do not publish your home address, phone number, student ID, passwords or private documents.
-
----
-*Portfolio note: Update every project status honestly. Distinguish completed, tested, prototype and planned features. Do not upload private credentials, Wi-Fi passwords, API keys or personal data.*
+## Future Improvements
+- More reliable segment coordination
+- Better obstacle sensing
+- Improved enclosure and cable management
+- Repeatable movement tests
